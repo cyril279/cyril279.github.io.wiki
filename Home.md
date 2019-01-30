@@ -1,7 +1,9 @@
 A map of breadcrumbs so that I can keep track of how I got here.
 This information was critical for keeping track of myself while still setting things up, and then over and over again as the scope grew.  The details got more sparse as I got comfortable, which resulted in cleaner docs at some point, but will the more-sparse notes be sufficient as I get back into user mode, and the knowledge fades?
 
-Also, apparently I want a markdown wiki. I'm mis-using github. suggestions?
+Also, apparently I want a markdown wiki. I'm mis-using github. suggestions?  
+**I guess I start here:**  
+https://ourcodeworld.com/articles/read/782/top-5-best-node-js-based-open-source-self-hosted-web-wiki-knowledgebase-applications
 
 ### History
 - **openSUSE @tumbleweed (Gnome) 2019/02** (rolling,zypper,clean/simple/easy DE,PakAvl+,ComSup+)
