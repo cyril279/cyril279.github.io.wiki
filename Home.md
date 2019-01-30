@@ -1,4 +1,4 @@
-[fileshare](../markdown/fileshare.md)  
+[fileshare](fileshare)  
 [HARMONY-FLIRC-KODI](../markdown/HARMONY-FLIRC-KODI.md)  
 [kodi (Fedora)](../markdown/kodi-fedora.md)  
 [kodi (openSUSE)](../markdown/kodi-fedora.md)  
