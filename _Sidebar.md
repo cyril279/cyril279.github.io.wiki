@@ -1,3 +1,4 @@
+### Method
 [fileshare](fileshare)  
 [HARMONY-FLIRC-KODI](HARMONY-FLIRC-KODI)  
 [kodi (Fedora)](kodi-fedora)  
