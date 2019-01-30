@@ -1,7 +1,7 @@
 A map of breadcrumbs so that I can keep track of how I got here.
-This information was critical for keeping track of myself while still setting things up, and then over and over again as the scope grew.  The details got more sparse as I got comfortable, which resulted in cleaner docs at some point, but will the more-sparse notes be sufficient as I get back into user mode, and the knowledge fades?
+This information was critical for keeping track of my actions and thoughts while still setting things up, and was referenced repeatedly as the scope grew.  The details became increasingly sparse as I grew increasingly comfortable, which resulted in cleaner docs; but will the more-sparse notes be sufficient as I get back into user mode, and the knowledge fades?
 
-Also, apparently I want a markdown wiki. I'm mis-using github. suggestions?  
+Also, apparently I want a markdown wiki. I am mis-using github. suggestions?  
 **I guess I start here:**  
 https://ourcodeworld.com/articles/read/782/top-5-best-node-js-based-open-source-self-hosted-web-wiki-knowledgebase-applications
 
@@ -11,7 +11,7 @@ https://ourcodeworld.com/articles/read/782/top-5-best-node-js-based-open-source-
 - **Fedora (Gnome) 2016/11** (dnf,clean/simple/easy DE,PakAvl+,ComSup+,builds android,melikey)
 - **Elementary(Pantheon) 2016/09** (Beautiful OS,lightweight,OBF+,UB,over-simplified/over-limited controls)
 - +**openSUSE @tumbleweed (KDE)** 2016/09 (brilliant package management,rolling,ComSup+,PakAvl+, over-thinks & duplicates DE features,can’t get multimedia support right)
-- **Manjaro(KDE)** 2016/08 (OBF+,PakAvl+,ComSup+,rolling+,proprietary support+, KDE: pretty, but too-much menu-bars, scattered settings)
+- **Manjaro(KDE)** 2016/08 (OBF++,PakAvl+,ComSup+,rolling+,proprietary support+, KDE: pretty, but too-much menu-bars, scattered settings)
 - **Mint(Cinnamon)** 2016/03 (OBF++,UB, looks/feels dated)
 - **Ubuntu(Unity)** 2014/09 (OBF+,ComSup+,PakAvl+, but despise AptGet and Unity)
 
