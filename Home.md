@@ -21,7 +21,3 @@ Distribution version | DE | Initial Date | notes
 **PakAvl** = Package Availability  
 **ComSup** = Community support  
 **UB** = Ubuntu Based, so PakAvl+,ComSup+, but AptGet  
-
-### Archive  
-[colorspace](../markdown/colorspace.md)  
-[nvidia](../markdown/nvidia.md)  
