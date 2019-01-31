@@ -4,7 +4,10 @@ This information was critical for keeping track of my actions and thoughts while
 Also, apparently I want a markdown wiki. I am mis-using github. suggestions?  
 **I guess I start here:**  
 https://ourcodeworld.com/articles/read/782/top-5-best-node-js-based-open-source-self-hosted-web-wiki-knowledgebase-applications  
-Or [**github pages**](https://pages.github.com)
+**Or:**  
+https://pages.github.com <- currently | https://cyril279.github.io  
+http://raneto.com  
+https://www.mkdocs.org  
 
 ### History
 Distribution version | DE | Initial Date | notes
